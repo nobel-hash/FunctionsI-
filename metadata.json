@@ -1,0 +1,6 @@
+{
+  "name": "MathPlay",
+  "description": "Interaktive Mathematik-Lernplattform für Studierende zum Trainieren von Funktionstypen, Verschiebungen und Spiegelungen mit SCORM-1.2-Integration für Moodle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

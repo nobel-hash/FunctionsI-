@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  color-scheme: dark;
+  background-color: #020617;
+  color: #f1f5f9;
+}
+
+body {
+  letter-spacing: 0.005em;
+}
+
+.jxgbox {
+  position: relative;
+  overflow: hidden;
+  background-color: #0b1220;
+  border-radius: 0.75rem;
+  border: 1px solid #1e293b;
+  touch-action: none;
+  -ms-touch-action: none;
+}
+
+.JXGtext {
+  background-color: transparent;
+  font-family: var(--font-mono);
+  padding: 0;
+  margin: 0;
+  user-select: none;
+}
+
+.jxgbox text {
+  font-family: var(--font-mono) !important;
+  user-select: none;
+}
+
+.katex {
+  font-size: 1.05em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
